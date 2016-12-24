@@ -1,0 +1,1 @@
+Od grabu i leszczyny różni się kwiatami żeńskimi zebranymi w kotki, a nie występującymi w luźnych gronach (grab) lub po 2 (leszczyna); od olszy zaś nie drewniejącymi i odpadającymi z owocami łuskami kwiatów żeńskich i okrągłymi w przekroju młodymi gałązkami.
