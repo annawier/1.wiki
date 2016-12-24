@@ -1,0 +1,1 @@
+Posiada lekką i zwiewną koronę.
