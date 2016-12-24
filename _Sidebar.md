@@ -6,4 +6,4 @@
 - [rodzaje podobne]
 
 [Home]:https://github.com/annawier/1/wiki
-[Morfologia]:
+[Morfologia]:https://github.com/annawier/1/wiki/Morfologia
